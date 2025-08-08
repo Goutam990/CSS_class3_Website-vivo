@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.mainContent{
+    width: 100vw;
+    height: 100vh;
+}
+
+.main_nav{
+    width: 100%;
+    box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+}
+
+.section-1{
+    width: 90%; /* It contains navbar and navbar width will be 90% of the vw*/
+    height: 40px;  /* navbar ki height utni jisme content ka jaye --40px is sufficient*/
+    display: flex; /* flex to arrange in rows. and to implement flex propertis*/
+    justify-content: space-between; /* The items within the flex container will be space evenly. item distributed horizontally- first item-start from edge and last end with edge. item in between start and end will be spaced evenly.*/
+    align-items: center;  /* In flex box. items will be in center alogn the vertical axies.*/
+    margin: 0 auto;    /* it fixes item in center having zero margin from all around*/
+}
+
+.left-part{
+    width: 50%; /*left-part div apne container ki width ka 50% space lega.This div will allow me to decide how much to took space horizontally.*/
+    display: flex; /* flex banane s - i can  arrange items horizontally in one line*/
+}
+
+.navbar-midContent{
+
+    display: flex; /*to make container a flex container.*/
+    width: 100%; /* overlapping with parant. parant ka 100 % mtlb left-part div ka 100% use krega. flexbox items arrange in one line horizontally. not the main-nav*/
+    gap: 2em;    /* em - relative unit- depends on fontsize. setting spacing between items gap-- items ke bech space*/
+
+
+    justify-content: flex-end; /* additional-- soo that mid items align with right edge.*/
+
+}
+
+.navbar-rightpart-iconvala{
+    width: 90px; /* This particular element will took 90 px width  irrespective of the containers size.*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section2-main-ka-bhi-main{
+    margin-top: 4em;    /* additional -- To give more attractive view*/
+    width: 90%;   /* section 2 apne parant ke relative 90% space lega*/
+}
+
+
+.section-2-ka-main-ka-phlaItem{
+    width: 50%;  /* section 2 ke relative m 50% space lega*/
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    margin: 0 auto;
+}
+
+#phone-image{
+    width: 100%;
+}
+
+.navbar-leftLogo{
+    font-size: 3.2em;
+}
+
+
+
+
